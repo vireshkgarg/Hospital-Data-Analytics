@@ -2,6 +2,9 @@
 
 ## Project Overview
 This Power BI project involves the comprehensive healthcare dataset containing over 55,000 records. The primary objective was to transform raw, high-volume data into an interactive dashboard that provides actionable business insights, identifies trends, and supports data-driven decision-making.
+
+![image](https://github.com/vireshkgarg/Hospital-Data-Analytics/blob/d3465cbc35797a2268994cc3692d8ee76c0db9c5/Dashboard.png)
+
 ## Tools & Technologies Used
 1. Power BI Desktop: Used as the primary environment for report authoring and dashboard creation.
 2. Microsoft Excel: As the source data file ("Healthcare Analysis Dataset.xlsx") for initial data review and to provide the raw dataset.
